@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>PerfAct Enterprises (PTY) LTD — Building Enterprises. Empowering Excellence.</title>
+  <meta name="description" content="PerfAct Enterprises (PTY) LTD is a diversified holding company committed to strategic leadership, corporate innovation, and creative impact across Southern Africa and beyond." />
+  <meta name="keywords" content="PerfAct Enterprises, Business Solutions, PerfCorp, Mino Meloli, Southern Africa, Corporate Innovation, Strategic Consulting" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sparkle overlay layer -->
+  <div class="sparkle-layer" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════
+       HERO / HEADER SECTION
+  ═══════════════════════════════════ -->
+  <header class="hero" id="top">
+    <img
+      src="images/perfact-logo.png"
+      alt="PerfAct Enterprises (PTY) LTD Logo"
+      class="hero-logo"
+    />
+
+    <h1 class="hero-headline">
+      Building Enterprises.<br />
+      <em>Empowering Excellence.</em>
+    </h1>
+
+    <p class="hero-subtext">
+      The holding company behind strategic consulting, corporate
+      innovation, and creative production excellence.
+    </p>
+
+    <a href="#divisions" class="btn-primary" id="explore-btn">
+      <span class="arrow-down">↓</span>
+      <span>Explore Our Divisions</span>
+    </a>
+  </header>
+
+  <!-- ═══════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <h2 class="section-title reveal">About PerfAct Enterprises</h2>
+
+      <div class="about-body">
+        <p class="reveal reveal-delay-1">
+          PerfAct Enterprises (PTY) LTD is a diversified holding company committed to <strong>strategic
+          leadership</strong>, institutional excellence, corporate innovation, and creative impact.
+        </p>
+        <p class="reveal reveal-delay-2">
+          Through its trading divisions, PerfAct delivers high-level consulting, enterprise development,
+          and music production solutions across Southern Africa and beyond.
+        </p>
+        <p class="reveal reveal-delay-3">
+          We combine strategy, structure, and creativity to build sustainable and future-ready organizations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       OUR TRADING DIVISIONS SECTION
+  ═══════════════════════════════════ -->
+  <section class="divisions" id="divisions">
+    <div class="section-container">
+      <h2 class="section-title reveal">Our Trading Divisions</h2>
+    </div>
+
+    <div class="divisions-grid">
+
+      <!-- Card 1: Business Solutions -->
+      <article class="div-card card-business reveal reveal-delay-1" id="card-business">
+        <img
+          src="images/business-solutions-logo.png"
+          alt="PerfAct Business Solutions Logo"
+          class="card-logo"
+        />
+        <p class="card-desc">
+          Strategic Planning, Regulatory Economics, Organisational Development,
+          and Project &amp; Change Management.
+        </p>
+        <a href="#" class="btn-card btn-card-navy" id="btn-business-solutions">
+          Enter Business Solutions
+        </a>
+      </article>
+
+      <!-- Card 2: PerfCorp (featured) -->
+      <article class="div-card card-perfcorp reveal" id="card-perfcorp">
+        <img
+          src="images/perfcorp-logo.png"
+          alt="PerfCorp Logo"
+          class="card-logo"
+        />
+        <p class="card-desc">
+          Corporate structuring, enterprise innovation, venture development &amp;
+          high-level investment operations.
+        </p>
+        <a href="#" class="btn-card btn-card-blue" id="btn-perfcorp">
+          Enter PerfCorp
+        </a>
+      </article>
+
+      <!-- Card 3: Mino & Meloli -->
+      <article class="div-card card-music reveal reveal-delay-2" id="card-music">
+        <img
+          src="images/music-logo.png"
+          alt="PerfAct Mino and Meloli Music Division Logo"
+          class="card-logo"
+        />
+        <p class="card-desc">
+          Music consulting, studio production, performance coaching, workshops,
+          and bespoke event management.
+        </p>
+        <a href="#" class="btn-card btn-card-gold" id="btn-mino-meloli">
+          Enter Mino &amp; Meloli
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       WHY CHOOSE PERFACT SECTION
+  ═══════════════════════════════════ -->
+  <section class="why-choose" id="why-choose">
+    <div class="section-container">
+      <h2 class="section-title reveal">Why Choose PerfAct?</h2>
+
+      <ul class="checklist" role="list">
+        <li class="reveal reveal-delay-1">Multidisciplinary Expertise</li>
+        <li class="reveal reveal-delay-2">Strategic &amp; Creative Integration</li>
+        <li class="reveal reveal-delay-3">Corporate Governance Foundation</li>
+        <li class="reveal reveal-delay-1">Results-Driven Execution</li>
+        <li class="reveal reveal-delay-2">African-rooted. Globally Minded.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════ -->
+  <footer id="footer">
+    <p>
+      &copy; 2025 <strong>PerfAct Enterprises (PTY) LTD</strong>.
+      All rights reserved. &nbsp;|&nbsp; Building Enterprises. Empowering Excellence.
+    </p>
+  </footer>
+
+  <!-- ═══════════════════════════════════
+       SCROLL REVEAL SCRIPT
+  ═══════════════════════════════════ -->
+  <script>
+    (function () {
+      const revealEls = document.querySelectorAll('.reveal');
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      revealEls.forEach((el) => observer.observe(el));
+    })();
+  </script>
+
+</body>
+</html>
