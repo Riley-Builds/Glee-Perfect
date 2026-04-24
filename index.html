@@ -9,119 +9,139 @@
   <meta name="description" content="PerfAct Enterprises (PTY) LTD is a diversified holding company committed to strategic leadership, corporate innovation, and creative impact across Southern Africa and beyond." />
   <meta name="keywords" content="PerfAct Enterprises, Business Solutions, PerfCorp, Mino Meloli, Southern Africa, Corporate Innovation, Strategic Consulting" />
 
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Sparkle overlay layer -->
-  <div class="sparkle-layer" aria-hidden="true"></div>
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
 
   <!-- ═══════════════════════════════════
        HERO / HEADER SECTION
   ═══════════════════════════════════ -->
-  <header class="hero" id="top">
-    <img
-      src="images/perfact-logo.png"
-      alt="PerfAct Enterprises (PTY) LTD Logo"
-      class="hero-logo"
-    />
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-brand">
+        <img
+          src="images/perfact-logo.png"
+          alt="PerfAct Enterprises (PTY) LTD Logo"
+          class="hero-logo"
+        />
+        <span class="hero-tagline">EST. 2024 — JOHANNESBURG</span>
+      </div>
 
-    <h1 class="hero-headline">
-      Building Enterprises.<br />
-      <em>Empowering Excellence.</em>
-    </h1>
+      <h1 class="hero-headline">
+        <span class="headline-line">Building</span>
+        <span class="headline-line indent">Enterprises.</span>
+        <em class="headline-emphasis">Empowering</em>
+        <em class="headline-emphasis indent-2">Excellence.</em>
+      </h1>
 
-    <p class="hero-subtext">
-      The holding company behind strategic consulting, corporate
-      innovation, and creative production excellence.
-    </p>
+      <p class="hero-subtext">
+        A diversified holding company committed to strategic leadership,
+        institutional excellence, and creative impact across Southern Africa.
+      </p>
 
-    <a href="#divisions" class="btn-primary" id="explore-btn">
-      <span class="arrow-down">↓</span>
-      <span>Explore Our Divisions</span>
-    </a>
+      <a href="#divisions" class="btn-primary">
+        <span>Explore Our Divisions</span>
+      </a>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-number">01</div>
+    </div>
   </header>
 
   <!-- ═══════════════════════════════════
        ABOUT SECTION
   ═══════════════════════════════════ -->
   <section class="about" id="about">
-    <div class="section-container">
-      <h2 class="section-title reveal">About PerfAct Enterprises</h2>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2 class="section-title">About</h2>
+    </div>
 
-      <div class="about-body">
-        <p class="reveal reveal-delay-1">
-          PerfAct Enterprises (PTY) LTD is a diversified holding company committed to <strong>strategic
-          leadership</strong>, institutional excellence, corporate innovation, and creative impact.
-        </p>
-        <p class="reveal reveal-delay-2">
-          Through its trading divisions, PerfAct delivers high-level consulting, enterprise development,
-          and music production solutions across Southern Africa and beyond.
-        </p>
-        <p class="reveal reveal-delay-3">
-          We combine strategy, structure, and creativity to build sustainable and future-ready organizations.
-        </p>
-      </div>
+    <div class="about-content">
+      <p class="about-lead">
+        PerfAct Enterprises is a diversified holding company committed to <strong>strategic
+        leadership</strong>, institutional excellence, corporate innovation, and creative impact.
+      </p>
+      <p class="about-body">
+        Through its trading divisions, PerfAct delivers high-level consulting, enterprise development,
+        and music production solutions across Southern Africa and beyond. We combine strategy, structure, and creativity to build sustainable and future-ready organizations.
+      </p>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════════
+  <!-- ═══════════════════════════��═══════
        OUR TRADING DIVISIONS SECTION
   ═══════════════════════════════════ -->
   <section class="divisions" id="divisions">
-    <div class="section-container">
-      <h2 class="section-title reveal">Our Trading Divisions</h2>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2 class="section-title">Trading Divisions</h2>
     </div>
 
     <div class="divisions-grid">
 
       <!-- Card 1: Business Solutions -->
-      <article class="div-card card-business reveal reveal-delay-1" id="card-business">
-        <img
-          src="images/business-solutions-logo.png"
-          alt="PerfAct Business Solutions Logo"
-          class="card-logo"
-        />
-        <p class="card-desc">
-          Strategic Planning, Regulatory Economics, Organisational Development,
-          and Project &amp; Change Management.
-        </p>
-        <a href="#" class="btn-card btn-card-navy" id="btn-business-solutions">
-          Enter Business Solutions
-        </a>
+      <article class="div-card" id="card-business">
+        <span class="card-number">01</span>
+        <div class="card-content">
+          <img
+            src="images/business-solutions-logo.png"
+            alt="PerfAct Business Solutions Logo"
+            class="card-logo"
+          />
+          <h3 class="card-title">Business Solutions</h3>
+          <p class="card-desc">
+            Strategic Planning, Regulatory Economics, Organisational Development,
+            and Project & Change Management.
+          </p>
+          <a href="#" class="btn-card">Enter Division →</a>
+        </div>
       </article>
 
-      <!-- Card 2: PerfCorp (featured) -->
-      <article class="div-card card-perfcorp reveal" id="card-perfcorp">
-        <img
-          src="images/perfcorp-logo.png"
-          alt="PerfCorp Logo"
-          class="card-logo"
-        />
-        <p class="card-desc">
-          Corporate structuring, enterprise innovation, venture development &amp;
-          high-level investment operations.
-        </p>
-        <a href="#" class="btn-card btn-card-blue" id="btn-perfcorp">
-          Enter PerfCorp
-        </a>
+      <!-- Card 2: PerfCorp -->
+      <article class="div-card featured" id="card-perfcorp">
+        <span class="card-number">02</span>
+        <div class="card-content">
+          <img
+            src="images/perfcorp-logo.png"
+            alt="PerfCorp Logo"
+            class="card-logo"
+          />
+          <h3 class="card-title">PerfCorp</h3>
+          <p class="card-desc">
+            Corporate structuring, enterprise innovation, venture development &amp;
+            high-level investment operations.
+          </p>
+          <a href="#" class="btn-card">Enter Division →</a>
+        </div>
       </article>
 
       <!-- Card 3: Mino & Meloli -->
-      <article class="div-card card-music reveal reveal-delay-2" id="card-music">
-        <img
-          src="images/music-logo.png"
-          alt="PerfAct Mino and Meloli Music Division Logo"
-          class="card-logo"
-        />
-        <p class="card-desc">
-          Music consulting, studio production, performance coaching, workshops,
-          and bespoke event management.
-        </p>
-        <a href="#" class="btn-card btn-card-gold" id="btn-mino-meloli">
-          Enter Mino &amp; Meloli
-        </a>
+      <article class="div-card" id="card-music">
+        <span class="card-number">03</span>
+        <div class="card-content">
+          <img
+            src="images/music-logo.png"
+            alt="PerfAct Mino and Meloli Music Division Logo"
+            class="card-logo"
+          />
+          <h3 class="card-title">Mino & Meloli</h3>
+          <p class="card-desc">
+            Music consulting, studio production, performance coaching, workshops,
+            and bespoke event management.
+          </p>
+          <a href="#" class="btn-card">Enter Division →</a>
+        </div>
       </article>
 
     </div>
@@ -131,36 +151,51 @@
        WHY CHOOSE PERFACT SECTION
   ═══════════════════════════════════ -->
   <section class="why-choose" id="why-choose">
-    <div class="section-container">
-      <h2 class="section-title reveal">Why Choose PerfAct?</h2>
-
-      <ul class="checklist" role="list">
-        <li class="reveal reveal-delay-1">Multidisciplinary Expertise</li>
-        <li class="reveal reveal-delay-2">Strategic &amp; Creative Integration</li>
-        <li class="reveal reveal-delay-3">Corporate Governance Foundation</li>
-        <li class="reveal reveal-delay-1">Results-Driven Execution</li>
-        <li class="reveal reveal-delay-2">African-rooted. Globally Minded.</li>
-      </ul>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2 class="section-title">Why PerfAct</h2>
     </div>
+
+    <ul class="checklist" role="list">
+      <li><span>01</span> Multidisciplinary Expertise</li>
+      <li><span>02</span> Strategic & Creative Integration</li>
+      <li><span>03</span> Corporate Governance Foundation</li>
+      <li><span>04</span> Results-Driven Execution</li>
+      <li><span>05</span> African-rooted. Globally Minded.</li>
+    </ul>
   </section>
 
   <!-- ═══════════════════════════════════
        FOOTER
   ═══════════════════════════════════ -->
   <footer id="footer">
+    <div class="footer-brand">
+      <img src="images/perfact-logo.png" alt="PerfAct" class="footer-logo" />
+    </div>
     <p>
       &copy; 2025 <strong>PerfAct Enterprises (PTY) LTD</strong>.
-      All rights reserved. &nbsp;|&nbsp; Building Enterprises. Empowering Excellence.
+      Building Enterprises. Empowering Excellence.
     </p>
   </footer>
 
-  <!-- ═══════════════════════════════════
-       SCROLL REVEAL SCRIPT
-  ═══════════════════════════════════ -->
+  <!-- Animation Script -->
   <script>
-    (function () {
-      const revealEls = document.querySelectorAll('.reveal');
+    document.addEventListener('DOMContentLoaded', () => {
+      // Staggered reveal on load
+      const heroElements = document.querySelectorAll('.hero-content > *');
+      heroElements.forEach((el, i) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        el.style.transitionDelay = `${i * 0.15}s`;
+        setTimeout(() => {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }, 100);
+      });
 
+      // Scroll reveal
+      const revealEls = document.querySelectorAll('.about-content, .div-card, .checklist li, .section-header');
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
@@ -170,11 +205,10 @@
             }
           });
         },
-        { threshold: 0.15 }
+        { threshold: 0.1 }
       );
-
       revealEls.forEach((el) => observer.observe(el));
-    })();
+    });
   </script>
 
 </body>
